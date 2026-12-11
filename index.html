@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Stage Log">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Stage Log</title>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>Stage Log</h1>
+        <p id="date" class="muted"></p>
+      </div>
+      <div class="total">
+        <strong id="worked"></strong>
+        <span class="muted">worked</span>
+      </div>
+    </header>
+
+    <nav>
+      <button id="prev">‹</button>
+      <input type="date" id="picker">
+      <button id="next">›</button>
+      <button id="today" class="primary">Today</button>
+    </nav>
+
+    <section>
+      <button id="punch" class="primary big"></button>
+      <div class="times">
+        <label>Entry <input type="time" data-field="in"></label>
+        <label>Lunch start <input type="time" data-field="lunchStart"></label>
+        <label>Lunch end <input type="time" data-field="lunchEnd"></label>
+        <label>Exit <input type="time" data-field="out"></label>
+      </div>
+    </section>
+
+    <section>
+      <div class="row">
+        <h2>What I did</h2>
+        <span id="status" class="tag"></span>
+      </div>
+      <textarea id="notes" placeholder="Quick notes, any style"></textarea>
+      <div class="row">
+        <button id="generate">Write description</button>
+        <select id="language">
+          <option value="Italian">Italiano</option>
+          <option value="English">English</option>
+        </select>
+      </div>
+      <textarea id="description" placeholder="Description to paste into the log"></textarea>
+      <div class="row">
+        <button id="copy">Copy</button>
+        <button id="logged">Mark as logged</button>
+      </div>
+      <p id="message" class="muted"></p>
+    </section>
+
+    <section>
+      <h2>Past days</h2>
+      <ul id="history"></ul>
+    </section>
+
+    <details>
+      <summary>Settings</summary>
+      <label>Anthropic API key <input type="password" id="apiKey" placeholder="optional"></label>
+      <label>Your role <input type="text" id="role" placeholder="e.g. IT intern working on software"></label>
+      <label>Length
+        <select id="length">
+          <option value="short">Short</option>
+          <option value="long">Detailed</option>
+        </select>
+      </label>
+      <p class="muted">Data and key are stored only in this browser. Without a key, “Write description” opens Claude with the prompt.</p>
+    </details>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
