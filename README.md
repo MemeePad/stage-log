@@ -6,6 +6,8 @@ So I made this little app for my phone. During the day I tap when I get in, when
 
 It's not meant to track my hours to the minute, just a rough guide so I don't forget to log the day.
 
+It was designed for mobile, but **Give it a try:** https://memeepad.github.io/stage-log/
+
 <p>
   <img src="docs/today.png" alt="Today view with the punch button and the day's times" width="260">
   <img src="docs/description.png" alt="Notes turned into a description, marked as logged" width="260">
