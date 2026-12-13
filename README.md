@@ -1,5 +1,7 @@
 # Stage Log
 
+[![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [![Storage](https://img.shields.io/badge/Storage-localStorage-2E7D32)](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) [![Claude API](https://img.shields.io/badge/Descriptions-Claude_API-D97757)](https://docs.claude.com/) [![GitHub Pages](https://img.shields.io/badge/Hosted_on-GitHub_Pages-222222)](https://memeepad.github.io/stage-log/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
+
 During my university internship I had to log my hours and a short description of what I did each day on a portal. I kept forgetting to do it, and by the end of the week I couldn't remember what I'd done on Tuesday.
 
 So I made this little app for my phone. During the day I tap when I get in, when I go to lunch and when I leave, and I jot down a few notes. In the evening everything is ready to copy into the portal, and it helps me turn my notes into a proper description.
